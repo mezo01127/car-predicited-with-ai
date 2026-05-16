@@ -1,24 +1,21 @@
-# House Price Prediction & Classification 🏠
+# Car Price Prediction & Market Analysis 🚗
 
-This project implements a dual-approach machine learning system to analyze property data, estimate specific house prices, and classify them into market price categories using Python.
+This project implements a complete machine learning pipeline to analyze automotive data and predict vehicle market values based on their specifications and features.
 
 ## 🚀 Key Features
-* **Price Estimation:** Built a **Linear Regression** model to accurately predict house prices based on physical features like area, bedrooms, and bathrooms.
-* **Price Classification:** Developed a **Logistic Regression** model to classify properties into market categories (Low, Medium, High).
-* **Data Visualization:** Performed Exploratory Data Analysis (EDA) using **Seaborn** and **Matplotlib**, creating correlation heatmaps and pair plots to extract business insights.
+* **Predictive Modeling:** Built and optimized machine learning models, including **Random Forest** and **Linear Regression**, to estimate car prices with high reliability.
+* **Data Pipeline (ETL):** Executed extensive data cleaning, handled missing values, and performed feature engineering to prepare the dataset for training.
+* **Exploratory Data Analysis (EDA):** Created interactive visualizations to identify key market drivers and correlations influencing vehicle depreciation and pricing.
+* **Performance Evaluation:** Evaluated and compared model accuracy using metrics like **R2 Score** to ensure optimal performance.
 
 ## 🛠️ Tech Stack & Libraries
 * **Language:** Python
 * **Data Processing:** Pandas, NumPy
 * **Data Visualization:** Matplotlib, Seaborn
-* **Machine Learning:** Scikit-Learn (LinearRegression, LogisticRegression, train_test_split, metrics)
+* **Machine Learning:** Scikit-Learn (RandomForestRegressor, LinearRegression, model_selection, metrics)
 
-## 📊 Dataset Structure
-The models are trained on a property dataset containing:
-* `Area`: The square footage of the house.
-* `Bedrooms` & `Bathrooms`: Number of rooms.
-* `Price` / `Price_Category`: Targets for regression and classification tasks.
-
-## 📈 Model Evaluation
-* **Regression:** Evaluated using Mean Squared Error (MSE) and R2 Score to ensure predictive accuracy.
-* **Classification:** Evaluated using Accuracy Score to track classification performance.
+## 📊 Project Workflow
+1. **Data Cleaning:** Handling null values, duplicates, and data type formatting.
+2. **EDA:** Visualizing price distributions, mileage impact, and categorical feature analysis.
+3. **Feature Engineering:** Encoding categorical variables and scaling features where necessary.
+4. **Model Training & Evaluation:** Splitting data into training/testing sets and tuning hyperparameters for the best fit.
